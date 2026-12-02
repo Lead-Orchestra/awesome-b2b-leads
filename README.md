@@ -64,6 +64,8 @@ High-performance, scalable frameworks for scraping B2B data:
   Visual scraper for non-developers; supports JS-rendered sites.
 - **ParseHub** – https://parsehub.com  
   Good for static and semi-dynamic websites.
+- **GMapsScraper AI** – https://gmapsscraper.io  
+  Chrome extension, REST API, and MCP server to extract Google Maps business leads.
 
 ---
 
