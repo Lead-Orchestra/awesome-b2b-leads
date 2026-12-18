@@ -99,6 +99,8 @@ Turn raw scraped data into **sales-ready enriched profiles**.
   50+ enrichment sources in one API (or UI). Great for workflows.
 - **FullContact** – https://fullcontact.com  
   Person-level identity resolution & enrichment.
+- **Leadsets** – https://www.leadsets.ai  
+  Flat-priced B2B contact and company data API and remote MCP server for AI agents, with email verification status, match reasons, and checked_at dates.
 
 ---
 
