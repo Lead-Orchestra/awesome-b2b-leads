@@ -99,6 +99,8 @@ Turn raw scraped data into **sales-ready enriched profiles**.
   50+ enrichment sources in one API (or UI). Great for workflows.
 - **FullContact** – https://fullcontact.com  
   Person-level identity resolution & enrichment.
+- **traxy** - https://traxy.ai  
+  AI GTM engine for B2B teams with a remote MCP server (`https://api.traxy.ai/api/v1/mcp`) and `npx -y traxy-mcp` to find B2B leads, run ICP prospecting, and prepare LinkedIn and email outbound.
 
 ---
 
