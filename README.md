@@ -97,6 +97,8 @@ Turn raw scraped data into **sales-ready enriched profiles**.
   Massive dataset for people + company attributes.
 - **Clay** – https://clay.com  
   50+ enrichment sources in one API (or UI). Great for workflows.
+- **FundedThisWeek** – https://fundedthisweek.com  
+  Daily verified U.S. SEC EDGAR Form D operating startup raises (~86% fund/SPV noise stripped), verified domains, and live ATS hiring counts with free Clay-ready CSV/JSON/MCP feeds.
 - **FullContact** – https://fullcontact.com  
   Person-level identity resolution & enrichment.
 
