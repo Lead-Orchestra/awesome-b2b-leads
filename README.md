@@ -127,6 +127,9 @@ Necessary for large-scale scraping without blocks.
   API for JS rendering + proxies + browser automation.
 - **Zyte Smart Proxy Manager** – https://zyte.com  
 
+- **FlashIP** – https://www.flaship.com/?r=market  
+  Global proxy network with static residential, static datacenter, dynamic residential and dynamic mobile IPs; 90M+ real dedicated proxies across 195+ countries and regions with a 99.9% uptime rate.
+
 ---
 
 # 🔄 **n8n Workflows & Automation Nodes**
