@@ -97,6 +97,8 @@ Turn raw scraped data into **sales-ready enriched profiles**.
   Massive dataset for people + company attributes.
 - **Clay** – https://clay.com  
   50+ enrichment sources in one API (or UI). Great for workflows.
+- **Autotouch AI** – https://www.autotouch.ai  
+  AI-first B2B sales engagement with Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel outreach, 2-way Attio/HubSpot CRM sync, and Connected Apps MCP.
 - **FullContact** – https://fullcontact.com  
   Person-level identity resolution & enrichment.
 
