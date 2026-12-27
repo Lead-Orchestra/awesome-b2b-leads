@@ -99,6 +99,8 @@ Turn raw scraped data into **sales-ready enriched profiles**.
   50+ enrichment sources in one API (or UI). Great for workflows.
 - **FullContact** – https://fullcontact.com  
   Person-level identity resolution & enrichment.
+- **SitePulse AI API** – https://github.com/dzuy09/sitepulse-ai-kit  
+  Zero-browser URL-to-Markdown, 0–100 Technical SEO audit, and B2B lead/tech-stack enrichment API with importable n8n workflow JSON & Python CSV batch script (50 req/mo free on RapidAPI).
 
 ---
 
