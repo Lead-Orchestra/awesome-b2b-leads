@@ -169,6 +169,7 @@ Ready-to-use n8n workflow templates for B2B lead automation, sourced from [aweso
 
 ## 📝 **Forms & Lead Capture**
 
+- [MB Global Autopublisher](https://mb-global-marketplace-commercial.pages.dev/producto-autopublisher.html) - Local desktop tool (Windows, macOS, Linux; Python 3.11+) for preparing, deduplicating and tracking B2B directory and marketplace submissions with human-in-the-loop controls and offline Ed25519 licensing.
 - **Conversational Interviews with AI Agents and n8n Forms** – Implements AI-powered conversational interviews using n8n Forms for interactive data collection. [Template](https://github.com/enescingoz/awesome-n8n-templates/blob/main/Forms_and_Surveys/Conversational%20Interviews%20with%20AI%20Agents%20and%20n8n%20Forms.json)
 - **Email Subscription Service with n8n Forms, Airtable and AI** – Manages email subscriptions with n8n Forms, stores data in Airtable, and uses AI for processing. [Template](https://github.com/enescingoz/awesome-n8n-templates/blob/main/Forms_and_Surveys/Email%20Subscription%20Service%20with%20n8n%20Forms,%20Airtable%20and%20AI.json)
 - **Qualifying Appointment Requests with AI & n8n Forms** – Uses AI to qualify and process appointment requests submitted through n8n Forms. [Template](https://github.com/enescingoz/awesome-n8n-templates/blob/main/Forms_and_Surveys/Qualifying%20Appointment%20Requests%20with%20AI%20&%20n8n%20Forms.json)
